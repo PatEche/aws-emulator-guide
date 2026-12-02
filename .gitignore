@@ -1,0 +1,70 @@
+# ==========================================
+# AWS & Local Emulator (Seguridad y Certificados)
+# ==========================================
+.aws/
+*.pem
+*.p12
+*.crt
+*.key
+truststore.*
+emulator_credentials
+.emulator/
+
+# ==========================================
+# Variables de entorno y Secretos
+# ==========================================
+.env
+.env.*
+*.secret
+credentials.json
+
+# ==========================================
+# AWS Lambda (Empaquetados y Artefactos)
+# ==========================================
+*.zip
+*.tar.gz
+dist/
+build/
+package/
+
+# ==========================================
+# Terraform (Infraestructura como Código)
+# ==========================================
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# ==========================================
+# Python (Boto3 / Scripts / Lambdas)
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# ==========================================
+# Node.js (AWS SDK / Lambdas)
+# ==========================================
+node_modules/
+npm-debug.log*
+
+# ==========================================
+# Sistema Operativo y Editores (Windows / VS Code)
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
